@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.local
+.venv
+venv/
+env/
+
+# Node.js
+node_modules/
+dist/
+.DS_Store
