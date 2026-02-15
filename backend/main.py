@@ -63,3 +63,5 @@ def transcribe_youtube(request: YouTubeRequest):
 @app.post("/api/generate-quiz")
 def generate_quiz(context: str = Form(...), num_questions: int = Form(5)):
     return quiz_generator.generate_quiz_from_context(context, num_questions)
+
+# Handled global api exception overrides
