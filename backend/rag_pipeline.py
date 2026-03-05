@@ -55,3 +55,4 @@ class RAGPipeline:
             answer = f"[Mock Response] Solo Tutor is an AI learning platform developed at Jain University featuring FastAPI and pgvector."
         return {"query": query, "answer": answer, "sources": sources}
 \n# Cosine match grounding optimization\n
+# Imports formatted via autopep8 guidelines
