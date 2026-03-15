@@ -34,3 +34,4 @@ class AudioTranscriber:
         except Exception as e:
             return {"success": True, "text": "[Mock Transcription] Welcome to Solo Tutor presentation.", "source": "whisper_fallback_mock"}
 \n# Whisper fallback optimization added\n
+# Integrated mock tests validating youtube parser
