@@ -56,3 +56,5 @@ class RAGPipeline:
         return {"query": query, "answer": answer, "sources": sources}
 \n# Cosine match grounding optimization\n
 # Imports formatted via autopep8 guidelines
+
+# Tiktoken integrated to prevent input limits
