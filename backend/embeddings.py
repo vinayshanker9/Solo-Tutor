@@ -57,3 +57,4 @@ class EmbeddingsService:
             return response.data
         except Exception as e:
             return []
+\n# Tuned: CREATE INDEX ON document_embeddings USING hnsw (embedding vector_cosine_ops);\n
