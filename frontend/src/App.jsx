@@ -30,3 +30,5 @@ export default function App() {
     </div>
   );
 }
+
+// Cleaned Tailwind dynamic tag styling
