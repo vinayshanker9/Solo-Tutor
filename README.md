@@ -75,3 +75,7 @@ docker-compose up --build
 > **Title**: *Multimodal Retrieval-Augmented Ingest and Adaptive Learning Assessment Systems*
 > **Co-Inventor**: Vinay Shanker
 > **Current Status**: Patent filing in progress, administrative review phase.
+
+
+### Variable Mappings
+PORT and DB parameters are configured via environment bindings.
