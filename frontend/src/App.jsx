@@ -32,3 +32,5 @@ export default function App() {
 }
 
 // Cleaned Tailwind dynamic tag styling
+
+// Standardized state variables in panel shell
